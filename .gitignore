@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Databricks
+.databricks/
+.databricks-connect
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Secrets — nunca commitar
+*.env
+.env.*
+*secret*
+*sas-token*
+
+# Notebooks artifacts
+.ipynb_checkpoints/
