@@ -72,7 +72,7 @@ Consumo e exibição dos dados relacionados a modelagem e tabelas agragadas
 ## Decisões de design
 
 - **Medallion (Bronze/Silver/Gold)** — separa ingestão, modelagem e consumo.
-- **Star schema na Silver** — facilita o desenho das agregações da Gold e mantém o modelo legível para a BU. Dims com surrogate keys (`row_number()`).
+- **Star schema na Silver** — facilita o desenho das agregações da Gold e mantém o modelo legível para a BU.
 - **Summary tables na Gold** — pré-agrega os KPIs.
 
 ## Next steps (pós-MVP)
